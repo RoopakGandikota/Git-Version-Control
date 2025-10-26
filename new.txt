@@ -1,3 +1,6 @@
 Hello from new.txt
 This is Git hub tutorial.
 We have learnt about git status , git commit ,git add till now and created new file using touch cmd andto edit used vi command and to save and exit :wq is used, here w means write and q means quit(save).
+
+remote means you are working with url
+origin means name of the url
